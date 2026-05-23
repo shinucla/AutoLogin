@@ -1,0 +1,57 @@
+{
+  "wow_exe": "C:\\D_Drive\\Games\\World of Warcraft - WOTLK 3.3.5a\\Wow.exe",
+  "window_title": "World of Warcraft",
+  "ui": {
+    "change_realm_client_x": 1708,
+    "change_realm_client_y": 73
+  },
+  "timing": {
+    "before_login_sec": 5,
+    "after_launch_sec": 5,
+    "after_username_sec": 2,
+    "after_password_sec": 2,
+    "after_login_submit_sec": 5,
+    "after_change_realm_click_sec": 5,
+    "after_realm_select_sec": 5,
+    "after_enter_world_sec": 5,
+    "after_logout_sec": 5,
+    "key_delay_ms": 120
+  },
+  "accounts": [
+    {
+      "username": "test",
+      "password": "test",
+      "servers": [
+        {
+          "name": "Icecrow",
+          "realm_click_x": 714,
+          "realm_click_y": 273,
+          "characters": [
+            { "name": "Char1", "click_x": 1655, "click_y": 151, "logouttime": 60 },
+            { "name": "Char2", "click_x": 1654, "click_y": 220 },
+            { "name": "Char3", "click_x": 1654, "click_y": 308 },
+            { "name": "Char4", "click_x": 1655, "click_y": 394 },
+            { "name": "Char5", "click_x": 1664, "click_y": 470 },
+            { "name": "Char6", "click_x": 1673, "click_y": 544 },
+            { "name": "Char7", "click_x": 1675, "click_y": 633 },
+            { "name": "Char8", "click_x": 1671, "click_y": 706 },
+            { "name": "Char9", "click_x": 1667, "click_y": 788 },
+            { "name": "Char10", "click_x": 1652, "click_y": 860 }
+          ]
+        },
+        {
+          "name": "Blackrock [PvP only]",
+          "realm_click_x": 718,
+          "realm_click_y": 301,
+          "characters": []
+        },
+        {
+          "name": "Lordaeron",
+          "realm_click_x": 660,
+          "realm_click_y": 328,
+          "characters": []
+        }
+      ]
+    }
+  ]
+}

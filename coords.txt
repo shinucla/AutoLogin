@@ -1,0 +1,63 @@
+# AutoLogin coordinate recording
+# Recorded: 2026-05-22T09:39:27-07:00
+# Client-area pixels from top-left of the WoW window.
+# Copy values into config.json.
+
+[ui]
+change_realm_client_x=1708
+change_realm_client_y=73
+
+[realm_selection]
+realm_1_click_x=714
+realm_1_click_y=273
+realm_2_click_x=718
+realm_2_click_y=301
+realm_3_click_x=660
+realm_3_click_y=328
+
+[characters]
+character_1_click_x=1655
+character_1_click_y=151
+character_2_click_x=1654
+character_2_click_y=220
+character_3_click_x=1654
+character_3_click_y=308
+character_4_click_x=1655
+character_4_click_y=394
+character_5_click_x=1664
+character_5_click_y=470
+character_6_click_x=1673
+character_6_click_y=544
+character_7_click_x=1675
+character_7_click_y=633
+character_8_click_x=1671
+character_8_click_y=706
+character_9_click_x=1667
+character_9_click_y=788
+character_10_click_x=1652
+character_10_click_y=860
+
+# --- config.json snippet (example server) ---
+"ui": {
+  "change_realm_client_x": 1708,
+  "change_realm_client_y": 73
+},
+"servers": [
+  {
+    "name": "Realm1",
+    "realm_click_x": 714,
+    "realm_click_y": 273,
+    "characters": [
+      { "name": "Char1", "click_x": 1655, "click_y": 151 },
+      { "name": "Char2", "click_x": 1654, "click_y": 220 },
+      { "name": "Char3", "click_x": 1654, "click_y": 308 },
+      { "name": "Char4", "click_x": 1655, "click_y": 394 },
+      { "name": "Char5", "click_x": 1664, "click_y": 470 },
+      { "name": "Char6", "click_x": 1673, "click_y": 544 },
+      { "name": "Char7", "click_x": 1675, "click_y": 633 },
+      { "name": "Char8", "click_x": 1671, "click_y": 706 },
+      { "name": "Char9", "click_x": 1667, "click_y": 788 },
+      { "name": "Char10", "click_x": 1652, "click_y": 860 }
+    ]
+  }
+]
